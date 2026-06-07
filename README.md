@@ -6,8 +6,6 @@
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3500&pause=1200&color=9447F7&center=true&vCenter=true&width=750&lines=Full-Stack+Web+Developer;Building+Modern+Digital+Experiences;Computer+Engineering+Student;UI%2FUX+%26+Creative+Designer" />
 </p>
 
-<h1 align="center">Hi 👋, I'm Kusai Aksoy</h1>
-
 <p align="center">
 🎓 3rd-Year Computer Engineering Student <br>
 💻 Full-Stack Web Developer <br>
